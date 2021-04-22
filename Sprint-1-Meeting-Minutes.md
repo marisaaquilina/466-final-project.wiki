@@ -1,4 +1,4 @@
-# Meeting 1 Minutes
+# Meeting 1
 
 **Scrum master:** Marisa Aquilina
 
