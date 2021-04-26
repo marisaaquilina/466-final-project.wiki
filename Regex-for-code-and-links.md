@@ -1,6 +1,6 @@
 Below is how code snippets and external links are defined in raw text.
 
-Code: <pre><code> "code snippet" </code></pre>
+Code: "<pre><code>" "code snippet" "</code></pre>"
 Example:
         <pre><code>for (const [reportKey, reportValue] of Object.entries(value)) {
         //  console.log(reportKey, reportValue);
