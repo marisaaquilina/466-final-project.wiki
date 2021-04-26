@@ -2,7 +2,7 @@ Below is how code snippets and external links are defined in raw text.
 
 Code: <pre><code> "code snippet" </code></pre>
 Example:
-        **<pre><code>**for (const [reportKey, reportValue] of Object.entries(value)) {
+        <pre><code>for (const [reportKey, reportValue] of Object.entries(value)) {
         //  console.log(reportKey, reportValue);
         // this[&quot;reportKey&quot;] = reportKey;
         if (
@@ -31,7 +31,7 @@ Example:
           // reportKeyData[this[&quot;reportKey&quot;][0]] = dataSet;
         }
       }
-**</code></pre>**
+</code></pre>
 
 External Links: <p>LINK : "link" </a></p>
 Example: **<p>LINK **: <a href="https://stackblitz.com/edit/angular-data-service-sample-64gcpa" rel="nofollow noreferrer">https://stackblitz.com/edit/angular-data-service-sample-64gcpa**</a></p>**
