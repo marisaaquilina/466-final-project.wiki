@@ -15,3 +15,20 @@
 * #4 pushed by Friday
 * #6 pushed by Saturday
 * #9 pushed by Sunday
+
+# Meeting 2
+
+**Scrum master:** Marisa Aquilina
+
+**Date:** 04/27/21
+
+**Attendees:** Marisa Aquilina, Chloe Hebert, Riley Wartenberg
+
+**Agenda:**
+1. Stand-up 
+* Marisa: Pre-processing and entity tagger, Q) What subtopics are we querying using API?
+* Chloe: Retrieving from Stackoverflow subdomain, Q) Should we pull comments on answers?
+* Riley: Created wiki about snippet and link regex
+
+2. Discuss timeline for next week's commits
+* No commits until next meeting, except for optional additional data retrieval
