@@ -25,7 +25,7 @@
 **Attendees:** Marisa Aquilina, Chloe Hebert, Riley Wartenberg
 
 **Agenda:**
-1. Stand-up 
+1. Do stand-up 
 * Marisa: Pre-processing and entity tagger, Q) What subtopics are we querying using API?
 * Chloe: Retrieving from Stackoverflow subdomain, Q) Should we pull comments on answers?
 * Riley: Created wiki about snippet and link regex
