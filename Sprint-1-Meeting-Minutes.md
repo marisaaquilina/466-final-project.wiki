@@ -50,6 +50,7 @@
 2. Discuss timeline for this week's commits
 * Marisa/Riley: Move #11 to In Progress, Create lexical fetures
 * Chloe/Riley: Move #12 to In Progress, Creating non-lexical features
+
 Q: Will we need to work synchronously for this upcoming sprint?
 
 3. Reflection
