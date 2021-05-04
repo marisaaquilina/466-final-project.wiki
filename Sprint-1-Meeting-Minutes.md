@@ -32,3 +32,25 @@
 
 2. Discuss timeline for next week's commits
 * No commits until next meeting, except for optional additional data retrieval
+
+# Meeting 3
+
+**Scrum master:** Marisa Aquilina
+
+**Date:** 05/04/21
+
+**Attendees:** Marisa Aquilina, Chloe Hebert, Riley Wartenberg
+
+**Agenda:**
+1. Do stand-up 
+* Marisa: Moved #11 and #12 to To Do
+* Chloe: Not blocked
+* Riley: Not blocked
+
+2. Discuss timeline for this week's commits
+* Marisa/Riley: Move #11 to In Progress, Create lexical fetures
+* Chloe/Riley: Move #12 to In Progress, Creating non-lexical features
+Q: Will we need to work synchronously for this upcoming sprint?
+
+3. Reflection
+* Everyone has been keeping a good pace with timely commits! 
