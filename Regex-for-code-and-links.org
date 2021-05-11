@@ -34,6 +34,6 @@ Example:
       }
 </code></pre>
 
-External Links: <p>LINK : "link" </a></p>
+External Links: <a href="link" </a></p>
 
 Example: <p>LINK : <a href="https://stackblitz.com/edit/angular-data-service-sample-64gcpa" rel="nofollow noreferrer">https://stackblitz.com/edit/angular-data-service-sample-64gcpa</a></p>
