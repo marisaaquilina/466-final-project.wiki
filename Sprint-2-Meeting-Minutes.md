@@ -15,3 +15,24 @@ Agenda:
 2. Discuss timeline for this week's commits
 Discussed in stand-up
 3. Project Status Time Assignment
+
+# Meeting 2
+
+Scrum master: Chloe Hebert
+
+Date: 05/11/21
+
+Attendees: Marisa Aquilina, Chloe Hebert, Riley Wartenberg
+
+Agenda:
+
+1. Do stand-up
+* Marisa: Working on converting text to corpus, not in dataframe yet.
+* Riley: Detecting links/code snippets. See Wiki for reference. New dataset for this too. 
+* Chloe: Created features for if an answer reply was made by the question author, the distance between the answer score and the question score, and the length of an answer reply.
+TF analysis tasks still not assigned: count number of shared entities between questions/answer.
+Assigned to Riley.
+
+2. Discuss timeline for this week's commits
+Aim to finish tasks by Thursday
+3. Create slide deck
