@@ -36,3 +36,23 @@ Assigned to Riley.
 2. Discuss timeline for this week's commits
 Aim to finish tasks by Thursday
 3. Create slide deck
+
+# Meeting 3
+
+Scrum master: Chloe Hebert
+
+Date: 05/13/21
+
+Attendees: Marisa Aquilina, Chloe Hebert, Riley Wartenberg
+
+Agenda:
+
+1. Do stand-up
+* Marisa: Almost done on Corpus
+* Riley: Finished link/code snippet + entity analysis tasks
+* Chloe: Finished non-lexical feature task
+
+2. Review slide deck
+3. Combine datasets to make it easier to process new data
+4. Retrospective
+For next week: will try all features on classifiers
