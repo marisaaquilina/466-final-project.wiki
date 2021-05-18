@@ -56,3 +56,17 @@ Agenda:
 3. Combine datasets to make it easier to process new data
 4. Retrospective
 For next week: will try all features on classifiers
+
+Scrum master: Chloe Hebert
+
+Date: 05/18/21
+
+Attendees: Marisa Aquilina, Chloe Hebert, Riley Wartenberg
+
+Agenda:
+
+1. Do stand-up for remaining sprint 2 issues
+* Marisa: Started train-test split, started SVM which is still running on non-normalized data
+
+2. Assigned classifiers to try
+3. Plan on fleshing out sprint 3 planning on Thursday
