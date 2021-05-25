@@ -25,3 +25,4 @@ Agenda:
 * Marisa: Writing feature importance, working on linear regression for ranking
 * Riley: Going to work on converting Random Forest classifier to do ranking
 * Chloe: Data preprocessing for ranked column, working on ranking for bayes classifier
+2. Talk about ranking and ensemble ideas
