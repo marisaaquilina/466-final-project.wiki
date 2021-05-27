@@ -26,3 +26,16 @@ Agenda:
 * Riley: Going to work on converting Random Forest classifier to do ranking
 * Chloe: Data preprocessing for ranked column, working on ranking for bayes classifier
 2. Talk about ranking and ensemble ideas
+
+**Meeting 3**
+
+Date: 05/27/21
+
+Attendees: Marisa Aquilina, Chloe Hebert, Riley Wartenberg
+
+Agenda
+1. Do stand-up
+* Marisa: converted SVM to ranking and implemented spearmanr statistics to evaluate results
+* Riley: Converted Random Forest Classifier to ranking and starting looking into Mean average precision
+* Chloe: converted bayes to ranking and regression to ranking
+2. Worked on combining models to create an ensemble model
